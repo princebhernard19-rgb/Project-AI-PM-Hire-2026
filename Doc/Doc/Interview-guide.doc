@@ -1,0 +1,27 @@
+We are looking for high "Agency" and "Technical Intuition."
+Module 1: The Behavioral Test (Soft Skills)
+Q1: Targeting "Tolerance for Ambiguity"
+> "Tell me about a time you were halfway through a product cycle and a foundational change (e.g., a new model release or a massive shift in API performance) rendered your current roadmap obsolete. How did you handle the pivot?"
+> 
+ * The "Look For" (Green Flags): The candidate demonstrates low ego regarding their previous work. They mention a systematic "impact assessment" (cost, latency, capability) of the new tech and show they communicated the "Why" clearly to the engineering team to maintain morale.
+ * The "Red Flag": Frustration with the technology's pace; a tendency to "stick to the plan" despite the tech being inferior; or waiting for "leadership" to tell them what to do.
+Q2: Targeting "Ethical Decision Making & Safety"
+> "Describe a situation where you had to balance a high-performing AI feature against a potential safety or bias risk. What trade-offs did you make, and how did you justify them to stakeholders?"
+> 
+ * The "Look For" (Green Flags): Mentioning specific mitigation strategies like Guardrails, PII masking, or "Human-in-the-loop" systems. They should acknowledge that 100% safety is impossible and speak in terms of risk tiers.
+ * The "Red Flag": Dismissing ethics as "legal's job" or giving a generic "AI is biased" answer without a specific technical or process-driven solution they implemented.
+Module 2: The Technical Case (Hard Skills)
+The Prompt: "The Customer Support Agent"
+"Our startup provides a B2B SaaS for property managers. They are overwhelmed by tenant emails. You are tasked with building an 'Auto-Responder' that doesn't just draft replies, but actually takes actions (e.g., booking a plumber). Walk me through the architecture of this feature."
+The Answer Key (What you need to hear):
+ * RAG over Fine-Tuning: A good PM knows we don't fine-tune a model on tenant handbooks; we use RAG (Retrieval-Augmented Generation) to pull the latest building rules into the prompt.
+ * Tool Calling / Function Calling: They should explain how the LLM triggers an action (e.g., "The model outputs a structured JSON that hits our 'Book_Plumber' API").
+ * The "Eval" Strategy: They must mention how they test this. "I'd create a 'Golden Dataset' of 50 complex tenant emails and run them through our pipeline daily to check for accuracy."
+ * Traditional Code vs. AI: They should identify parts of the problem that don't need AI (e.g., "The notification system should be a standard event-driven microservice, not an LLM").
+Module 3: The "Curiosity" Test (The Obsession Filter)
+The Question:
+> "What is a specific AI research paper, GitHub repo, or 'under-the-radar' tool you’ve experimented with in the last 30 days that has nothing to do with your current job?"
+> 
+Why this works:
+In a field moving this fast, "experience" has a half-life of 6 months. You aren't looking for what they knew—you are looking for their rate of learning. * The Hype Rider: Will mention "ChatGPT" or "Midjourney" or a high-level news headline from a major tech blog.
+ * The Builder: Will mention a specific library (e.g., LangGraph, DSPy, Mojo), a specific paper (e.g., "I was looking at the new 'Speculative Decoding' research"), or a weird side project they built to automate their own life.
