@@ -1,0 +1,22 @@
+Senior AI Product Manager | GenAI Feature Squad
+The Hook: Build the Future, Not the Hype
+Most companies are just putting a "chat" skin on a legacy product. We are rebuilding the core experience from the ground up using agentic workflows that actually solve problems. If you are tired of AI "demos" and want to ship high-stakes, production-grade intelligence that users can't live without, let’s talk.
+The Mission: Your Impact
+As our Senior AI PM, you are the architect of our Generative AI Feature Squad. Your mission isn't just to "add AI"—it’s to define the next generation of our platform. You will bridge the gap between cutting-edge research and delightful user experiences, turning raw LLM tokens into high-margin business value. You will be responsible for the "Brain" of our product, ensuring it is fast, accurate, and contextually aware.
+A Day in the Life
+ * Architecting the Context: You’ll collaborate with engineers to refine our RAG (Retrieval-Augmented Generation) pipeline, ensuring the model has the exact "knowledge" it needs to be helpful.
+ * The "Eval" War Room: You’ll spend time analyzing model performance logs, identifying why a specific query hallucinated, and adjusting the evaluation framework to prevent it from happening again.
+ * UX Pattern Design: You’ll white-board with designers to figure out how to handle 5-second model latencies—deciding between streaming text, optimistic UI, or background "agent" processing.
+ * Token Economics: You’ll run the math on a new feature idea to see if the inference cost scales, or if we should down-cycle from a frontier model to a fine-tuned, smaller open-source model.
+ * Customer Deep-Dives: You’ll jump on calls with power users to see where the AI is hitting friction and where it’s providing "magic" moments.
+The Requirements: You are...
+ * A Technical Polymath: You can hold your own in a deep-dive conversation about vector embeddings, context windows, and Python scripts, but you speak the language of "User Value."
+ * An Iterative Builder: You believe a shipped product is better than a perfect strategy. You live for the "Ship-Measure-Learn" cycle.
+ * Data-Obsessed: You don't rely on "vibes." You define success through hard metrics: groundedness scores, latency p99s, and cost-per-active-user.
+ * A Master of Ambiguity: You aren't rattled when a model update changes the behavior of your feature overnight; you pivot, re-test, and redeploy.
+ * An AI Native: You’ve been building with LLMs long enough to know their limitations and their "superpowers."
+The Anti-Pitch: This is NOT for you if...
+ * You want a "Prompt Engineering" role: We need a product leader, not someone who just writes clever instructions for ChatGPT.
+ * You fear the terminal: If looking at a JSON file or a database query makes you uncomfortable, you’ll struggle in this squad.
+ * You need a 100% predictable roadmap: AI tech moves weekly. If you can’t handle your priorities shifting based on a new model release, you’ll find our pace frustrating.
+ * You are a "Visionary Only": If you don't enjoy the "grimy" work of debugging why a model is underperforming, this isn't the seat for you.
